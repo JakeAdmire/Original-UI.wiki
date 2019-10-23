@@ -21,4 +21,4 @@ ReactDOM.render(<App />, document.querySelector('#app'));
 
 That's it! Just import the component you want to use from `original-ui` and render it!
 
-Read through the documentation for specific components for more detailed examples, instructions, and a list of available parameters.
+Read through the [documentation for specific components](https://github.com/JakeAdmire/Original-UI/wiki/Components#everything-in-original-ui-is-a-component) for more detailed examples, instructions, and a list of available parameters.

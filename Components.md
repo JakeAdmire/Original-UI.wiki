@@ -25,11 +25,11 @@ On this page you'll find an alphabetized list of all the components that you rec
 Each component preview will also direct you to its own unique page with its description, examples, previews, and parameters all in one convenient location.
 
 ## [Icon]()
-The Icon component utilizes Font Awesome to create super simple, rounded Icons like this:
+The **Icon** component utilizes [Font Awesome](https://fontawesome.com) to create super simple, rounded Icons like this:
 ![icon example](https://user-images.githubusercontent.com/44077214/67168473-22574500-f362-11e9-8c02-961901f03072.png)
 
 ## [TextInput]()
-The TextInput is extremely customizable. It can be a simple input, or be an important piece of a complicated survey form. This is what it might look like as a password input:
+The **TextInput** component is extremely customizable. It can be a simple input, or be an important piece of a complicated survey form. This is what it might look like as a password input:
 ![example textinput](https://user-images.githubusercontent.com/44077214/67174278-b931fa80-f37e-11e9-8e9c-fe374a3642cb.png)
 
 --- 

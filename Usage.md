@@ -1,5 +1,4 @@
-## Usage
-### Let's get started with React and Original-UI
+## Let's get started with React and Original-UI
 
 First, make sure you've followed the installation instructions [here](https://github.com/JakeAdmire/Original-UI/wiki#installation)
 

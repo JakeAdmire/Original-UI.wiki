@@ -1,0 +1,24 @@
+## What is Original-UI?
+
+Do you ever feel like you're spending too much time building complex CSS components and layouts?
+
+Does it seem like you're unnecessarily reinventing the wheel?
+
+Like the effort-to-result ratio isn't quite worth it?
+
+---
+
+**Original-UI** aims to solve these problems by providing you with a simple and elegant solution: Flexible, customize-able React components.
+
+## Installation
+
+To install and save in your `package.json` dependencies run:
+
+```javascript
+// with npm
+npm i original-ui
+
+// with yarn
+yarn add original-ui
+```
+

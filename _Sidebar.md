@@ -1,6 +1,6 @@
 - [Home](https://github.com/JakeAdmire/Original-UI/wiki#what-is-original-ui)
   - [Installation](https://github.com/JakeAdmire/Original-UI/wiki#installation)
-- [Usage](https://github.com/JakeAdmire/Original-UI/wiki/Usage)
+- [Usage](https://github.com/JakeAdmire/Original-UI/wiki/Usage#lets-get-started-with-react-and-original-ui)
   - [Quick Start](https://github.com/JakeAdmire/Original-UI/wiki/Usage#quick-start)
 - [Components](https://github.com/JakeAdmire/Original-UI/wiki/Components#everything-in-original-ui-is-a-component)
   - [Icon](https://github.com/JakeAdmire/Original-UI/wiki/Icon#need-a-quick-and-painless-icon-easy)

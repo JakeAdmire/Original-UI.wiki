@@ -22,3 +22,6 @@ npm i original-ui
 yarn add original-ui
 ```
 
+---
+
+Ready to learn more? [Click here to learn how to use **Original-UI**.](https://github.com/JakeAdmire/Original-UI/wiki/Usage#lets-get-started-with-react-and-original-ui)

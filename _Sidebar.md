@@ -4,4 +4,4 @@
   - [Quick Start](https://github.com/JakeAdmire/Original-UI/wiki/Usage#quick-start)
 - [Components](https://github.com/JakeAdmire/Original-UI/wiki/Components#everything-in-original-ui-is-a-component)
   - [Icon](https://github.com/JakeAdmire/Original-UI/wiki/Icon#need-a-quick-and-painless-icon-easy)
-  - [TextInput]()
+  - [TextInput](https://github.com/JakeAdmire/Original-UI/wiki/TextInput#need-to-make-a-textinput-of-some-kind)

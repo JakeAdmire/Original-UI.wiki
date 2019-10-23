@@ -1,0 +1,4 @@
+- [Home](https://github.com/JakeAdmire/Original-UI/wiki)
+  - [Installation](https://github.com/JakeAdmire/Original-UI/wiki#installation)
+- [Usage](https://github.com/JakeAdmire/Original-UI/wiki/Usage)
+  - [Quick Start](https://github.com/JakeAdmire/Original-UI/wiki/Usage#quick-start)

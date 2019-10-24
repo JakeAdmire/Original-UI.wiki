@@ -12,6 +12,12 @@ Like the effort-to-result ratio isn't quite worth it?
 
 ## Installation
 
+First you'll need to make sure that you're working in a React environment. 
+
+**[Click here to learn how to start with React](https://reactjs.org/docs/create-a-new-react-app.html)**
+
+---
+
 To install and save in your `package.json` dependencies run:
 
 ```javascript
@@ -24,4 +30,6 @@ yarn add original-ui
 
 ---
 
-Ready to learn more? [Click here to learn how to use **Original-UI**.](https://github.com/JakeAdmire/Original-UI/wiki/Usage#lets-get-started-with-react-and-original-ui)
+Ready to learn more? 
+
+**[Click here to learn how to use Original-UI.](https://github.com/JakeAdmire/Original-UI/wiki/Usage#lets-get-started-with-react-and-original-ui)**

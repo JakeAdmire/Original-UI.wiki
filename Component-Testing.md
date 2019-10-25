@@ -33,7 +33,7 @@ describe('[Parameter] placeholderText', () => {
 })
 ```
 
-Notice the string within the `it` block `should have a default value`.
+Notice the string within the `it` block: `should have a default value`.
 
 There are several different types of tests we can do on a piece of functionality. They're separated into four syntaxes:
 - `should [not] have a default value`

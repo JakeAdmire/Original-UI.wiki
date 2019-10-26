@@ -44,15 +44,15 @@ import { TextInput } from  'original-ui'
 
 |Parameter| Data Type | Default Value | Description |
 |--|--|--|--|
-| `placeholderText` | `String` | `null` | _Pass a string to display as a placeholder_ |
-| labelText | `String` | `null` | _Pass a string to display as a label_ |
-| labelStyle | `Object` | `{ color: 'orange' }` | _Pass a style object to set the label's style rules_ |
-| isPassInput | `Boolean` | `false` | _Pass a boolean to determine whether you want the input's text obscured_ |
-| leftIcon | `Component` | `null` | _Pass an [Icon](#icon) component to display on the left side of the input_ |
-| rightIcon | `Component` | `null` | _Pass an [Icon](#icon) component to display on the right side of the input_ |
-| `width` | `String` | `'100%'` | _Pass a string to constrict the component's width_ |
 | `height` | `String` | `'50px'` | _Pass a string to constrict the component's height_ |
-| `textStyle` | `Object` | `{ fontSize: '16px', color: 'grey' }` | _Pass a style object to set the input text's style rules_ |
+| `isPassInput` | `Boolean` | `false` | _Pass a boolean to determine whether you want the input's text obscured_ |
+| `labelStyle` | `Object` | `{ color: 'orange' }` | _Pass a style object to set the label's style rules_ |
+| `labelText` | `String` | `null` | _Pass a string to display as a label_ |
+| `leftIcon` | `Component` | `null` | _Pass an [Icon](#icon) component to display on the left side of the input_ |
 | `onChange` | `Function` | `null` | _Pass a method that will receive the `event` object as a parameter_ |
+| `placeholderText` | `String` | `null` | _Pass a string to display as a placeholder_ |
+| `rightIcon` | `Component` | `null` | _Pass an [Icon](#icon) component to display on the right side of the input_ |
+| `textStyle` | `Object` | `{ fontSize: '16px', color: 'grey' }` | _Pass a style object to set the input text's style rules_ |
 | `value` | 'String' | `null` | _Pass a string to set the input's value_ |
+| `width` | `String` | `'100%'` | _Pass a string to constrict the component's width_ |
 ---
